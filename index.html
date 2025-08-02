@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>صفحة تواصل</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(-45deg, #00c6ff, #0072ff, #00ff85, #00d2ff);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            font-size: 2rem;
+        }
+
+        .buttons-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            transform: scale(1.05) translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .button i {
+            font-size: 24px;
+            animation: iconGlow 2s infinite;
+        }
+
+        @keyframes iconGlow {
+            0%, 100% {
+                text-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+            }
+            50% {
+                text-shadow: 0 0 15px rgba(255, 255, 255, 1);
+            }
+        }
+
+        .whatsapp-button {
+            background-color: #25d366;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #128c4a;
+        }
+
+        .telegram-button {
+            background-color: #0088cc;
+        }
+
+        .telegram-button:hover {
+            background-color: #006699;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .button {
+                padding: 12px 20px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- الصورة فوق العنوان فقط -->
+    <img src="https://files.catbox.moe/362f1d.png" alt="أيقونة" style="width: 100px; margin-bottom: 15px;" />
+
+    <h1>تواصل معنا</h1>
+
+    <div class="buttons-container">
+        <a href="https://wa.me/218944808304" target="_blank" rel="noopener noreferrer" class="button whatsapp-button" aria-label="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i> تواصل واتساب
+        </a>
+
+        <a href="https://t.me/AAA_HH7MD" target="_blank" rel="noopener noreferrer" class="button telegram-button" aria-label="تواصل عبر تليجرام">
+            <i class="fab fa-telegram"></i> تواصل تليجرام
+        </a>
+    </div>
+</body>
+</html>
